@@ -1,0 +1,8 @@
+{
+  "source": "Organizer results supplied by team in conversation; not independently refreshed",
+  "snapshot_date": "2026-12-03",
+  "team": "AI-VNV Longtail",
+  "category_order": ["Sel.", "Rain", "Constr.", "Overt.", "Inters.", "Night", "Snow"],
+  "v1": {"method": "Flat-Ground Reprojection + Trajectory Planner", "PQ": 87.14, "EMC_x_MMS": 3.330, "EMC": 0.70, "MMS": 4.79, "L2_mean_m": 2.45, "L2_median_m": 1.78, "categories": [92.99,84.69,85.27,85.75,87.29,85.06,82.70], "render_seconds": 1075.98, "zip_bytes": 803049023},
+  "v2": {"method": "Multi-View Yaw Reprojection + Trajectory Planner", "PQ": 88.90, "EMC_x_MMS": 3.619, "EMC": 0.76, "MMS": 4.79, "L2_mean_m": 2.45, "L2_median_m": 1.78, "categories": [94.26,84.99,86.29,87.84,87.81,98.22,84.63], "render_seconds": 6114.9, "zip_bytes": 1070369266}
+}
